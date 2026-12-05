@@ -5,7 +5,7 @@ const pageMarkup = "<header class=\"site-header\"><a class=\"brand\" href=\"#hom
 export default function HomePage() {
   return (
     <>
-      <main dangerouslySetInnerHTML={{ __html: pageMarkup }} />
+      <div dangerouslySetInnerHTML={{ __html: pageMarkup }} />
       <Script src="/script.js" strategy="afterInteractive" />
     </>
   );
